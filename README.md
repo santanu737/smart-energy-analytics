@@ -1,4 +1,5 @@
 # Smart Campus Energy Analytics and Forecasting System
+# live URL : https://smart-energy-analytics.onrender.com
 
 An end-to-end data science and web project that analyses real hourly electricity consumption of **university campus buildings**, detects abnormal usage, forecasts campus load, benchmarks buildings against each other, and shows everything on a web dashboard.
 
