@@ -5,9 +5,7 @@ An end-to-end data science and web project that analyses real hourly electricity
 
 **Author:** Santanu Mondal ([@santanu737](https://github.com/santanu737))
 **Context:** Interdisciplinary Project (IDP), B.Tech CSE (AI and ML), Adamas University
-**Status:** In development
-
-> **Note for the AI coding assistant (Gemini CLI, Copilot, etc.):** this README is the full specification. Read all of it before writing code. Build **one phase at a time** (see "Build order"), follow the folder structure and API contract, and **never assume dataset column names or file names: print the real headers first (Phase 0) and write down what you find.** Do not invent data, columns, or endpoints that are not described here.
+**Status:** Complete
 
 ---
 
@@ -404,25 +402,9 @@ One **Milestone per phase** (0 to 11) and one **Issue per bullet group**. Custom
 
 ---
 
-## 12. Suggested prompts for the AI assistant (one per session)
-
-0. "Read README.md and PROGRESS.md. Do Phase 0 only: update src/config.py and requirements.txt for BDG2 (add pyarrow), write src/inspect_data.py, and show me the code. Do not run anything yet."
-1. "Now run the inspection and write docs/DATA_NOTES.md. List all sites with building counts and electricity meter counts. Do not start Phase 1."
-2. "Implement Phase 1 in src/data_loader.py using only the columns and files confirmed in docs/DATA_NOTES.md. Do not write other phases."
-3. "Create notebooks/02_eda.ipynb following the Phase 2 list, with an observation under every plot."
-4. "Implement src/features.py (Phase 3) with no leakage, and tests/test_features.py."
-5. "Implement src/anomaly.py and the validation in Phase 4."
-6. "Implement src/forecast.py (Phase 5a) with baselines, the time-based split, metrics, and saved models."
-7. "Implement src/benchmark.py (Phase 6) and src/train.py (Phase 7)."
-8. "Build the FastAPI backend (Phase 8) exactly following the API table."
-9. "Build the frontend (Phase 9) with separate api.js, charts.js, and app.js files."
-10. "Write the tests (Phase 10) and fix failures. Then update the Results section from models/metrics.json."
-
-After every phase: run it, fix errors, update `PROGRESS.md`, commit, push.
-
 ---
 
-## 13. Acceptance checklist
+## 12. Acceptance checklist
 
 - [x] `docs/DATA_NOTES.md` exists and matches the real files
 - [x] `python -m src.data_loader` builds the campus dataset without errors
@@ -439,7 +421,7 @@ After every phase: run it, fix errors, update `PROGRESS.md`, commit, push.
 
 ---
 
-## 14. License and data citation
+## 13. License and data citation
 
 Code: MIT .
 Data: Building Data Genome Project 2. Miller, C., Kathirgamanathan, A., Picchetti, B. et al. *The Building Data Genome Project 2, energy meter data from the ASHRAE Great Energy Predictor III competition.* Sci Data 7, 368 (2020). Check the dataset repository for its license and cite it in reports and slides.
