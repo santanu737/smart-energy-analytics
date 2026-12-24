@@ -85,6 +85,11 @@ def login(body: LoginRequest):
     return {"access_token": create_access_token(user["username"]), "token_type": "bearer"}
 
 
+@app.post("/api/auth/demo", response_model=TokenResponse)
+def demo_login():
+    return {"access_token": create_access_token("guest"), "token_type": "bearer"}
+
+
 # ------------------------------------------------------------- protected
 @app.get("/api/campus/summary", dependencies=auth)
 def campus_summary(start: str | None = None, end: str | None = None):

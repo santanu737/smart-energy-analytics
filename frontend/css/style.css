@@ -102,6 +102,10 @@ body {
     background: var(--primary-hover);
 }
 
+#demo-btn {
+    margin-top: 0.75rem;
+}
+
 .error-msg {
     color: var(--accent-red);
     margin-top: 1rem;

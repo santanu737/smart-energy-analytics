@@ -32,6 +32,15 @@ def test_login_wrong_password_is_401(client, monkeypatch):
     assert r.status_code == 401
 
 
+def test_demo_login_token_accesses_campus_summary(client):
+    r = client.post("/api/auth/demo")
+    assert r.status_code == 200
+    assert r.json()["token_type"] == "bearer"
+    headers = {"Authorization": f"Bearer {r.json()['access_token']}"}
+    summary = client.get("/api/campus/summary", headers=headers)
+    assert summary.status_code == 200
+
+
 def test_protected_routes_need_a_valid_token(client):
     assert client.get("/api/campus/summary").status_code == 401
     bad = {"Authorization": "Bearer not.a.token"}

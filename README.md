@@ -347,6 +347,8 @@ uvicorn backend.main:app --reload
 # open http://127.0.0.1:8000
 ```
 
+Visitors can click "View Demo" to access the dashboard without a password.
+
 `.env.example`:
 ```
 SECRET_KEY=change_me
